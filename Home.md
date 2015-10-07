@@ -1,3 +1,3 @@
 Welcome to the War3Source wiki!
 
-Download builds from: http://ci.0xf.org/job/War3Source/
+Download builds from: http://ownageclan.com/jenkins/job/War3Source-Default1/
